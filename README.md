@@ -6,6 +6,11 @@ This project is a sci-fi cinematic spaceship opening sequence created using Unre
 ## 🎮 Engine Used
 - Unreal Engine
 
+## 🎬 Project Preview
+
+https://github.com/user-attachments/assets/3eb622dd-900f-466a-8d1b-a3c79da88576
+
+
 ## 🛠️ Tools and Features Used
 - Cine Camera Actor
 - Cinematic Sequencer
